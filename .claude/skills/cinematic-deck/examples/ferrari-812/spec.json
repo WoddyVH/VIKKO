@@ -1,0 +1,85 @@
+{
+  "output": "Ferrari 812 Superfast - Cinematic.pptx",
+  "footer": "Ferrari · 812 Superfast",
+  "morph_duration": 1.6,
+  "theme": {
+    "bg": "#070707",
+    "accent": "#E10600",
+    "text": "#F5F5F5",
+    "muted": "#8C8C8C",
+    "body": "#D2D2D2",
+    "title_font": "Arial Black",
+    "body_font": "Segoe UI"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Ferrari",
+      "title": "812 Superfast",
+      "subtitle": "La berlinette V12 la plus puissante de son époque",
+      "image": "assets/front.png",
+      "ghost": "812",
+      "notes": "Laisser la voiture apparaître, puis annoncer le sujet."
+    },
+    {
+      "type": "split",
+      "kicker": "Présentation",
+      "title": "812 Superfast",
+      "body": [
+        "Une GT à moteur V12 avant, dévoilée au Salon de Genève en 2017.",
+        "Héritière de la F12berlinetta, elle tire son nom de ses deux chiffres clés : 800 chevaux et 12 cylindres.",
+        "À sa sortie, c'est le modèle le plus puissant de la gamme Ferrari."
+      ],
+      "image": "assets/side.png",
+      "image_side": "right",
+      "ghost": "812"
+    },
+    {
+      "type": "bignumber",
+      "kicker": "Le cœur",
+      "number": "800",
+      "unit": "CV",
+      "body": [
+        "V12 atmosphérique de 6,5 litres",
+        "800 ch à 8 500 tr/min",
+        "718 Nm de couple à 7 000 tr/min"
+      ],
+      "image": "assets/rear.png",
+      "ghost": "V12"
+    },
+    {
+      "type": "stats",
+      "kicker": "Performances",
+      "title": "812 Superfast",
+      "image": "assets/rear.png",
+      "stats": [
+        {"value": "2,9 s", "label": "0 à 100 km/h"},
+        {"value": "7,9 s", "label": "0 à 200 km/h"},
+        {"value": "340", "label": "km/h en pointe"}
+      ],
+      "ghost": "340"
+    },
+    {
+      "type": "features",
+      "kicker": "Technologie",
+      "title": "812 Superfast",
+      "image": "assets/side.png",
+      "image_side": "left",
+      "items": [
+        "Boîte à double embrayage à 7 rapports",
+        "Roues arrière directrices (Virtual Short Wheelbase 2.0)",
+        "Première Ferrari à direction à assistance électrique",
+        "Propulsion, moteur V12 en position avant"
+      ],
+      "ghost": "2017"
+    },
+    {
+      "type": "closing",
+      "kicker": "Ferrari",
+      "title": "812 Superfast",
+      "subtitle": "Merci",
+      "image": "assets/front.png",
+      "ghost": "812"
+    }
+  ]
+}
